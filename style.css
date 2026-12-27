@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f5f0e7;
+    color: #244536;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+.intro,
+.gift {
+    background: #fffdf8;
+    padding: 55px 35px;
+    border: 1px solid #d6bd82;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.eyebrow {
+    color: #b18b46;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 55px);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: clamp(30px, 6vw, 43px);
+    margin-bottom: 12px;
+}
+
+.intro > p:not(.eyebrow) {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+button {
+    background: #244536;
+    color: white;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b18b46;
+    transform: translateY(-2px);
+}
+
+.hidden {
+    display: none;
+}
+
+.show-title {
+    color: #b18b46;
+    font-size: 22px;
+    letter-spacing: 5px;
+    margin: 20px 0 35px;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.details div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.detail-label {
+    color: #b18b46;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.details strong {
+    font-size: 20px;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 30px auto;
+    max-width: 500px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 315px;
+    aspect-ratio: 9 / 16;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.footer-message {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 35px;
+}
+
+.signature {
+    color: #b18b46;
+    font-style: italic;
+    margin-top: 18px;
+    font-size: 20px;
+}
+
+@media (max-width: 500px) {
+    .intro,
+    .gift {
+        padding: 40px 20px;
+    }
+
+    .details {
+        gap: 25px;
+    }
+}
